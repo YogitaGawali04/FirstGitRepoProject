@@ -1,0 +1,32 @@
+package day6_24092025;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class CallingPOM {
+
+	@Test
+	public static void executeMethod() {
+		// TODO Auto-generated method stub
+		
+		WebDriver driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		
+		Login_ORHM_usingPageFactory lin=new Login_ORHM_usingPageFactory(driver);
+		Logout_ORHM lout=new Logout_ORHM(driver);
+		
+		lin.url();
+		lin.enterUsername("Admin");
+		lin.enterPassword("admin123");
+		lin.clickOnLoginBtn();
+		
+		lout.clickOnProfile();
+		lout.clickOnLogout();
+
+	}
+
+}
