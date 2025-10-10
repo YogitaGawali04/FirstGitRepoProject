@@ -9,8 +9,7 @@
 		</define>
 			<run>
 			<!--<include name="EarlyMorningTest"></include>-->
-			<include name="mac.*"></include>
-			<exclude name="Regression"></exclude>
+			<include name="EarlyMorningTest"></include>
 			</run>
 		</groups>
 
